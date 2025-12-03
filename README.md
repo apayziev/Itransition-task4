@@ -2,6 +2,8 @@
 
 Data analysis project for book orders from three datasets.
 
+**🔗 [Live Dashboard](https://apayziev.github.io/Itransition-task4/)**
+
 ## What it does
 
 - Loads data from CSV, YAML, and Parquet files
